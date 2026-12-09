@@ -1,10 +1,4 @@
 
-// =================================
-// MOHANESWARAN N - PORTFOLIO JS
-// =================================
-
-
-// 1. MOBILE NAVIGATION
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
