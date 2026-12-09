@@ -1095,3 +1095,27 @@ button {
         font-size: 31px;
     }
 }
+
+/* BACKEND SKILL IMAGE */
+
+.skill-image {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 17px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(56,217,255,0.3);
+}
+
+.skill-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: 0.4s;
+}
+
+.skill-card:hover .skill-image img {
+    transform: scale(1.08);
+}
